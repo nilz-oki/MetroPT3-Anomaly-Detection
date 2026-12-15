@@ -9,7 +9,7 @@ L'objectif est d'identifier des comportements inhabituels dans les données des 
 ## Contenu du dépôt
 
 ```text
-MetroPT3_GitHub_Starter/
+MetroPT3-Anomaly-Detection/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
