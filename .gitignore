@@ -1,0 +1,17 @@
+# Python environments
+.venv/
+venv/
+
+# Temporary Python files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset
+notebooks/metropt+3+dataset/
+
+# System files
+.DS_Store
+Thumbs.db
